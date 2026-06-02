@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "MODOSU",
+    "slug": "modosu-mvp",
+    "version": "0.1.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "modosu",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.modosu.mvp"
+    },
+    "android": {
+      "package": "app.modosu.mvp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FFF7F0"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
